@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+*.db
+*.csv
+.venv/
+__pychache__/
+.ipynb_checkpoints/
+.DS_store
+Thumbs.db
